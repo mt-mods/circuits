@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-17 12:05-0500\n"
-"PO-Revision-Date: 2026-12-07 11:32+0000\n"
+"PO-Revision-Date: 2026-12-07 15:41+0000\n"
 "Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/circuits/"
 "de/>\n"
@@ -64,7 +64,7 @@ msgstr "Blaues"
 
 #: WIRES/wire_node.lua:87
 msgid "@1 Wire"
-msgstr "@1 Draht"
+msgstr "@1 Kabel"
 
 #: POWER/lever.lua:19
 msgid "Lever"
